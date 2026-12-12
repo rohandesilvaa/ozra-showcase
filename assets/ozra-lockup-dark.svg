@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8 330 84" width="990" height="252">
+  <title>Ozra</title>
+  
+  <defs>
+    <linearGradient id="oz-sky" x1="22" y1="14" x2="74" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D3DCFF"/>
+      <stop offset="0.55" stop-color="#93A0FF"/>
+      <stop offset="1" stop-color="#5E66F2"/>
+    </linearGradient>
+    <linearGradient id="oz-dusk" x1="28" y1="42" x2="80" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE0B8"/>
+      <stop offset="0.5" stop-color="#FFAE7E"/>
+      <stop offset="1" stop-color="#F2675A"/>
+    </linearGradient>
+    <clipPath id="oz-top"><polygon points="0,0 100,0 100,61 41,61 59,39 0,39"/></clipPath>
+    <clipPath id="oz-bottom"><polygon points="0,39 59,39 41,61 100,61 100,100 0,100"/></clipPath>
+    <mask id="oz-slit" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="#fff"/>
+      <polyline points="-4,39 59,39 41,61 104,61" fill="none" stroke="#000" stroke-width="5.5" stroke-linejoin="miter" stroke-miterlimit="10"/>
+    </mask>
+  </defs>
+  <g mask="url(#oz-slit)">
+    <circle cx="50" cy="50" r="36" fill="url(#oz-sky)" clip-path="url(#oz-top)"/>
+    <circle cx="50" cy="50" r="36" fill="url(#oz-dusk)" clip-path="url(#oz-bottom)"/>
+  </g>
+
+  <g transform="translate(116 0)">
+  <g fill="none" stroke="#EEF0FA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="24.5" cy="50" r="20.4"/>
+    <path d="M62 30 H97 L62 70 H97"/>
+    <path d="M113 70 V50 Q113 30 135 30"/>
+    <circle cx="171" cy="50" r="20.4"/>
+    <path d="M191.4 30 V70"/>
+  </g>
+  </g>
+</svg>
